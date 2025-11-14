@@ -1,75 +1,27 @@
-# Nuxt Minimal Starter
+# Тестовое задание для QTIM  
+**Автор:** Глубоков Герман
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
-
-## Setup
-
-Make sure to install dependencies:
+## Запуск проекта
 
 ```bash
 # npm
-npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
+npm i
 npm run dev
+````
 
-# pnpm
-pnpm dev
+## Краткое описание архитектуры
 
-# yarn
-yarn dev
+Проект выполнен на базовой архитектуре — в рамках тестового задания не увидел необходимости применять FSD-подход.
+При желании могу подробно рассказать, как структурировал бы проект с использованием FSD.
 
-# bun
-bun run dev
-```
+## Работа с API
 
-## Production
+Всё взаимодействие с бэкендом находится в директории **`store/article`** — здесь же расположены данные, которые используются во всём приложении.
 
-Build the application for production:
+## Плагины и fetch
 
-```bash
-# npm
-npm run build
+Инстанс `fetch` реализован в разделе **plugins**, поскольку именно там доступны переменные окружения. Это в том числе часть моего привычного подхода.
 
-# pnpm
-pnpm build
+---
 
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Если появятся вопросы — с удовольствием отвечу! :)
