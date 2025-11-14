@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+@theme {
+  --color-primary: #e2beff;
+  --color-secondary: #f3f3f3;
+  --color-secondary-active: #101010;
+  --color-secondary-foreground: white;
+  --color-secondary-accent: #e8e8e8;
+  --color-secondary-border: #e8e8e8;
+  --color-background: white; /* Цвет фона всего приложения */
+  --color-foreground: #101010; /* Основной цвет текста */
+
+  --text-h1--line-height: 100%;
+  --text-h1: 84px;
+
+  --text-h4--line-height: 124%;
+  --text-h4: 36px;
+
+  --text-base--line-height: 120%;
+  --text-base: 16px;
+
+  --text-button--line-height: 100%;
+  --text-button: 20px;
+
+  --text-20--line-height: 100%;
+  --text-20: 20px;
+}
+
+html {
+  color: var(--color-foreground);
+  background-color: var(--color-background);
+  font-family: "TT Commons";
+}
+
+.primary-btn {
+  @apply bg-secondary-active text-secondary-foreground px-8 py-4 rounded-full text-button font-normal cursor-pointer;
+}
+
+.pagination-btn {
+  @apply flex items-center leading-0 justify-center size-11 bg-secondary text-base rounded-xl hover:bg-secondary-accent transition-colors;
+}
+.pagination-btn.active {
+  @apply bg-secondary-active text-white;
+}
